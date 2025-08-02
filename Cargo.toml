@@ -1,0 +1,19 @@
+[package]
+name = "resigil"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.8"
+sha3 = "0.10"
+redis = "0.24"
+hex = "0.4"
+chrono = "0.4.41"
+tui = "0.19"
+crossterm = "0.27"
+shellexpand = "3"
+base64 = "0.21"
+
+[[bin]]
+name = "tui_demo"
+path = "src/tui_demo.rs"
